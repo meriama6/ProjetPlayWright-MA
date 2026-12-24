@@ -3,7 +3,7 @@ import {test as base} from 'playwright-bdd';
 import{LoginPage} from '../pages/LoginPage';
 import {InventoryPage} from '../pages/InventoryPage';
 import{CartPage} from '../pages/CartePage';
-import {CheckoutPage} from '../pages/Checkoutpage';
+import {CheckoutPage} from '../pages/CheckoutPage';
 
 
 //1 Liste de nos fixtures et leur type 
