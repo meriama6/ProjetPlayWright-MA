@@ -2,7 +2,7 @@ import {test, expect, Page} from '@playwright/test';
 import {LoginPage} from '../pages/LoginPage';
 import {InventoryPage} from '../pages/InventoryPage';
 import {CartPage} from '../pages/CartePage';
-import {CheckoutPage} from '../pages/Checkoutpage';
+import {CheckoutPage} from '../pages/CheckoutPage';
 import { uniqueName,uniqueLastName, randomPostalCode } from '../helpers/random';
 
  /* test('Ajout au panier',async({page}) =>{

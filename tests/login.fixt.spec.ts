@@ -1,4 +1,4 @@
-import {test, expect} from '../Fixtures/pages';
+import {test, expect} from '../fixtures/pages';
 
 test('connexion avec fixture', async({outilConnexion, inventoryPage, cartPage, checkoutPage }) => { 
     await outilConnexion.gotosaucedemo();
